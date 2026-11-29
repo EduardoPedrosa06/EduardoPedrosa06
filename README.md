@@ -10,7 +10,7 @@
 
 <br>
 
-<a href="mailto:eduardopedrosamiranda@gmail.com"><img src="https://img.shields.io/badge/Email-020A17?style=for-the-badge&logo=gmail&logoColor=DECCA2" alt="Email"></a>
+<a href="https://mail.google.com/mail/?view=cm&to=eduardopedrosamiranda@gmail.com">
 <a href="https://www.linkedin.com/in/eduardo-pedrosa-miranda-3baa12435/"><img src="https://img.shields.io/badge/LinkedIn-020A17?style=for-the-badge&logo=linkedin&logoColor=DECCA2" alt="LinkedIn"></a>
 <a href="https://SEU-PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-020A17?style=for-the-badge&logo=googlechrome&logoColor=DECCA2" alt="Portfolio"></a>
 
@@ -59,16 +59,6 @@ Right now I'm working with **C#**, **.NET** and **Python**, and I've also built 
 |---|---|---|
 | [**SentinelaLog**](https://github.com/joaofilipe23/Repositorio-do-Projeto-SentinelaLog) | Cybersecurity system that monitors computer lab access, scores each login by risk level and protects its logs with a chained integrity seal that detects tampering. | Python |
 | [**ALO RECIFE**](https://sites.google.com/d/1BjzBu8W6Smnpud4dHuFMeKzdkdCZavRt/p/1RewvLT6dZZbNGTNbZmSfSVwZyIS3yJsw/edit?pli=1) | Decommissioned public payphones in Recife turned into interactive tour guides that recommend places based on a few questions. Built by a Computer Science and Design team. | Arduino · C/C++ |
-
----
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EduardoPedrosa06&bg_color=020A17&color=DECCA2&line=B0A282&point=F5F2EA&area=true&area_color=0A2A55&hide_border=true" alt="Contribution graph" width="100%" />
-
-</div>
 
 ---
 
