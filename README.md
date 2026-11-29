@@ -12,7 +12,7 @@
 
 <a href="https://mail.google.com/mail/?view=cm&to=eduardopedrosamiranda@gmail.com"><img src="https://img.shields.io/badge/Email-020A17?style=for-the-badge&logo=gmail&logoColor=DECCA2" alt="Email"></a>
 <a href="https://www.linkedin.com/in/eduardo-pedrosa-miranda-3baa12435/"><img src="https://img.shields.io/badge/LinkedIn-020A17?style=for-the-badge&logo=linkedin&logoColor=DECCA2" alt="LinkedIn"></a>
-<a href="https://SEU-PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-020A17?style=for-the-badge&logo=googlechrome&logoColor=DECCA2" alt="Portfolio"></a>
+<a href="https://eduardopedrosa06.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-020A17?style=for-the-badge&logo=googlechrome&logoColor=DECCA2" alt="Portfolio"></a>
 
 </div>
 
