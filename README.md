@@ -73,7 +73,7 @@ On the management side, what drives me isn't giving orders. It's understanding t
 | [**SentinelaLog**](https://github.com/joaofilipe23/Repositorio-do-Projeto-SentinelaLog) | Cybersecurity system that monitors computer lab access, scores each login by risk level and protects its logs with a chained integrity seal that detects tampering. Built by a team of six. | Python |
 | [**Alô Recife**](https://sites.google.com/cesar.school/projeto-1-g10/home) | Decommissioned public payphones in Recife turned into interactive tour guides that recommend places based on a few questions. Built by a Computer Science and Design team. | Arduino · C/C++ |
 | [**Portfolio**](https://github.com/EduardoPedrosa06/portfolio) | Personal website built from scratch, with a 3D helix project gallery and all content separated from logic in a single data file. | HTML · CSS · JavaScript |
-
+| [**Edge of Adventure**](https://bernardo-filho.itch.io/edge-of-adventure-2026) | Retro-style adventure game inspired by *Adventure Time*, built as a team project. Players control Jake to recover Princess Bubblegum's stolen pie, exploring rooms, talking to characters, collecting items and solving dialogue puzzles. Playable in the browser. | Bitsy · Tuxedo |
 ---
 
 <div align="center">
